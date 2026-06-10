@@ -1,0 +1,206 @@
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="/BeanWealthAI/">
+<title>BeanWealth AI — Web3 Portfolio Copilot</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%230071e3'/></svg>">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<section id="hero" class="section section-white">
+  <div class="section-inner reveal">
+    <p class="eyebrow">New</p>
+    <h1 class="hero-headline">BeanWealth AI.</h1>
+    <p class="section-sub" style="margin-top:16px;">AI portfolio management. Traditional meets Web3. See the difference.</p>
+    <div style="display:flex;gap:12px;margin-top:32px;justify-content:center;flex-wrap:wrap;">
+      <a href="#demo" class="btn-primary">See the comparison <span class="chevron">›</span></a>
+      <a href="#problem" class="btn-secondary">Learn more <span class="chevron">›</span></a>
+    </div>
+    <div class="hero-visual" id="hero-phone">
+      <div class="hero-phone-status">
+        <span>9:41</span>
+        <span style="display:flex;gap:4px;align-items:center;">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M1 9l2 2c4.97-4.97 13.03-4.97 18 0l2-2C16.93 2.93 7.08 2.93 1 9zm8 8l3 3 3-3c-1.65-1.66-4.34-1.66-6 0zm-4-4l2 2c2.76-2.76 7.24-2.76 10 0l2-2C15.14 9.14 8.87 9.14 5 13z"/></svg>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M15.67 4H8.33C7.6 4 7 4.6 7 5.33v13.34C7 19.4 7.6 20 8.33 20h7.34c.73 0 1.33-.6 1.33-1.33V5.33C17 4.6 16.4 4 15.67 4zM13 18h-2v-1h2v1zm2-3H9V6h6v9z"/></svg>
+        </span>
+      </div>
+      <div class="hero-phone-content">
+        <div class="chat-bubble ai">Hello. I'm BeanWealth AI, your portfolio copilot.</div>
+        <div class="chat-bubble ai">I'll help you manage your wealth — on-chain and beyond.</div>
+        <div class="chat-bubble user" style="opacity:0.7;font-style:italic;">Show me what you can do.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="problem" class="section section-dark">
+  <div class="section-inner">
+    <h2 class="section-headline section-headline-light reveal">Even with AI advice,<br>you're still doing all the work.</h2>
+    <p class="section-sub section-sub-light reveal" style="margin-top:20px;">
+      AI tells you what to buy. Then you switch to your broker. Click. Click. Click. Screenshot. Send. Wait.
+      Traditional portfolio management is broken — even with an AI assistant.
+    </p>
+    <div style="display:flex;gap:64px;margin-top:64px;flex-wrap:wrap;justify-content:center;" class="reveal">
+      <div style="text-align:center;">
+        <div class="stat-value" style="color:white;" data-count="14" data-suffix=" taps" data-format="pct">0 taps</div>
+        <div style="color:rgba(255,255,255,0.5);font-size:14px;margin-top:8px;font-weight:500;">To execute one trade</div>
+      </div>
+      <div style="text-align:center;">
+        <div class="stat-value" style="color:white;" data-count="87" data-suffix="%" data-format="pct">0%</div>
+        <div style="color:rgba(255,255,255,0.5);font-size:14px;margin-top:8px;font-weight:500;">Give up mid-rebalance</div>
+      </div>
+      <div style="text-align:center;">
+        <div class="stat-value" style="color:white;" data-count="3" data-suffix="x" data-format="x">0x</div>
+        <div style="color:rgba(255,255,255,0.5);font-size:14px;margin-top:8px;font-weight:500;">App switching per action</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="demo" class="section section-gray" style="position:relative;">
+  <div class="section-inner">
+    <h2 class="section-headline reveal">Watch it work.</h2>
+    <p class="section-sub reveal" style="margin-top:12px;">Same goal. Different experience.</p>
+  </div>
+
+  <!-- Tab Switcher -->
+  <div class="demo-tabs" id="demo-tabs">
+    <button class="demo-tab active" data-tab="traditional" id="tab-traditional">Traditional Way</button>
+    <button class="demo-tab" data-tab="ai" id="tab-ai">AI x RWA Way</button>
+  </div>
+
+  <div class="demo-container reveal" id="demo-container">
+    <!-- Phone Mockup -->
+    <div class="demo-phone" id="demo-phone">
+      <div class="demo-phone-status">
+        <span id="phone-time">9:41</span>
+        <span id="phone-app-name" style="font-size:10px;font-weight:600;color:rgba(255,255,255,0.6);">BeanWealth AI</span>
+        <span style="display:flex;gap:4px;align-items:center;">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" style="color:rgba(255,255,255,0.4);"><path d="M1 9l2 2c4.97-4.97 13.03-4.97 18 0l2-2C16.93 2.93 7.08 2.93 1 9zm8 8l3 3 3-3c-1.65-1.66-4.34-1.66-6 0zm-4-4l2 2c2.76-2.76 7.24-2.76 10 0l2-2C15.14 9.14 8.87 9.14 5 13z"/></svg>
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" style="color:rgba(255,255,255,0.4);"><path d="M15.67 4H8.33C7.6 4 7 4.6 7 5.33v13.34C7 19.4 7.6 20 8.33 20h7.34c.73 0 1.33-.6 1.33-1.33V5.33C17 4.6 16.4 4 15.67 4zM13 18h-2v-1h2v1zm2-3H9V6h6v9z"/></svg>
+        </span>
+      </div>
+
+      <!-- Chat Screen -->
+      <div class="demo-phone-chat" id="demo-chat"></div>
+
+      <!-- Robinhood Screen -->
+      <div class="rh-screen" id="rh-screen" style="display:none;">
+        <div class="rh-header" id="rh-header"></div>
+        <div class="rh-body" id="rh-body"></div>
+        <div class="rh-footer" id="rh-footer"></div>
+      </div>
+
+      <!-- Sign/Action area inside phone -->
+      <div class="demo-phone-action" id="demo-phone-action" style="display:none;"></div>
+
+      <!-- Input area -->
+      <div class="demo-phone-input" id="demo-input-area">
+        <div class="demo-phone-input-field" id="demo-input-text">Message BeanWealth...</div>
+      </div>
+    </div>
+
+    <!-- Mac-style Dashboard -->
+    <div class="demo-dashboard" id="demo-dashboard">
+      <div class="demo-dash-topbar">
+        <div class="demo-dash-dot red"></div>
+        <div class="demo-dash-dot yellow"></div>
+        <div class="demo-dash-dot green"></div>
+        <div class="demo-dash-title" id="dash-title">Portfolio</div>
+      </div>
+      <div class="demo-dash-body" id="demo-dash-body">
+        <div id="dash-placeholder" style="text-align:center;padding:60px 0;color:#86868b;font-size:14px;">
+          Select a tab and start the demo
+        </div>
+        <div id="dash-content" style="display:none;">
+          <div class="demo-dash-chart-row">
+            <div class="demo-dash-spacer"></div>
+            <div class="demo-dash-chart-wrap">
+              <canvas id="donut-chart"></canvas>
+            </div>
+            <div id="dash-allocations" class="demo-dash-legend"></div>
+            <div class="demo-dash-spacer"></div>
+          </div>
+          <div class="demo-dash-summary">
+            <div class="demo-dash-row">
+              <span class="demo-dash-label">Total Value</span>
+              <span class="demo-dash-value" id="dash-total">--</span>
+            </div>
+            <div class="demo-dash-row">
+              <span class="demo-dash-label">Risk Level</span>
+              <span class="demo-dash-risk high" id="dash-risk"><span class="dot"></span> High</span>
+            </div>
+          </div>
+        </div>
+        <div id="dash-before-after" style="display:none;"></div>
+        <div id="dash-success" style="display:none;" class="success-state">
+          <div class="success-check">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
+          </div>
+          <div class="success-msg">Portfolio rebalanced.</div>
+          <div style="font-size:14px;color:#86868b;margin-top:4px;">Risk: Moderate &middot; Expected yield: 9.2% APY</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Tap counter -->
+  <div class="click-counter" id="click-counter" style="display:none;">
+    <span class="click-count-num" id="click-count-num">0</span> taps so far
+  </div>
+</section>
+
+<section id="features" class="section section-white">
+  <div class="section-inner">
+    <h2 class="section-headline reveal">Built different.</h2>
+    <p class="section-sub reveal" style="margin-top:12px;">Three principles. One promise.</p>
+    <div class="feature-grid reveal">
+      <div class="feature-card">
+        <div class="feature-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a7 7 0 0 1 7 7c0 2.38-1.19 4.47-3 5.74V17a2 2 0 0 1-2 2H10a2 2 0 0 1-2-2v-2.26C6.19 13.47 5 11.38 5 9a7 7 0 0 1 7-7z"/><line x1="10" y1="21" x2="14" y2="21"/></svg>
+        </div>
+        <h3>Intelligent.</h3>
+        <p>AI that understands market context, risk profiles, and your goals. Not a bot — a copilot.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+        </div>
+        <h3>Seamless.</h3>
+        <p>One conversation, one signature. No app switching. Cross-chain portfolio rebalancing without leaving the chat.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        </div>
+        <h3>Secure.</h3>
+        <p>Non-custodial. Always yours. Your keys, your tokens, your rules. BeanWealth never holds your assets.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="statement" class="section section-dark">
+  <div class="section-inner">
+    <h2 class="reveal" style="font-size:clamp(40px,7vw,80px);font-weight:700;letter-spacing:-0.03em;color:white;line-height:1.08;">
+      The future of finance,<br>in your pocket.
+    </h2>
+    <p class="section-sub section-sub-light reveal" style="margin-top:24px;">One conversation. One signature. Done.</p>
+  </div>
+</section>
+<footer id="footer" class="section section-white" style="padding:24px;">
+  <div class="footer-content">
+    <p class="footer-text">Demo experience. All data simulated. BeanWealth does not hold or access real assets.</p>
+    <p class="footer-text" style="margin-top:8px;">Copyright 2026 BeanWealth AI. All rights reserved.</p>
+    <div class="footer-links">
+      <a href="#">Privacy</a>
+      <a href="#">Terms</a>
+      <a href="#">Contact</a>
+    </div>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
